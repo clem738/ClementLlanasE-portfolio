@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clément Llanas – e-Portfolio</title>
+<meta name="description" content="e-Portfolio of Clément Llanas, electrical engineering student at ENSEEIHT (INP Toulouse).">
+<style>
+  :root{
+    --bg:#f6f7fb; --card:#ffffff; --ink:#1d2433; --muted:#5b6478;
+    --accent:#1a47b8; --accent-2:#2b3150; --line:#e3e6ef;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header{background:var(--accent-2);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+  .bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.7rem 1rem;flex-wrap:wrap;gap:.5rem}
+  .brand{font-weight:700;letter-spacing:.3px}
+  nav{display:flex;flex-wrap:wrap;gap:.25rem}
+  nav a{color:#cfd6f5;text-decoration:none;padding:.4rem .8rem;border-radius:999px;font-size:.92rem}
+  nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+  nav a.active{background:var(--accent);color:#fff}
+  main{max-width:1100px;margin:auto;padding:1.5rem 1rem 4rem}
+  section.tab{display:none;animation:fade .25s ease}
+  section.tab.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  h1{font-size:2rem;margin:.2rem 0 .6rem}
+  h2{font-size:1.4rem;margin:2rem 0 .8rem;border-left:4px solid var(--accent);padding-left:.6rem}
+  h3{margin:.2rem 0 .4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem;margin:1rem 0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+  .hero{display:flex;gap:2rem;align-items:center;flex-wrap:wrap}
+  .hero img{width:190px;height:190px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);background:#dde2f0}
+  .tagline{color:var(--muted);font-size:1.1rem;margin:0 0 1rem}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:.55rem 1.1rem;border-radius:8px;margin:.25rem .4rem .25rem 0;font-size:.95rem}
+  .btn.alt{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .btn:hover{opacity:.88}
+  .tag{display:inline-block;background:#e8edfb;color:var(--accent);border-radius:999px;padding:.1rem .65rem;font-size:.8rem;margin:.15rem .2rem .15rem 0}
+  .sub{display:flex;gap:.4rem;flex-wrap:wrap;margin:1rem 0 .2rem}
+  .sub a{border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;padding:.3rem .8rem;border-radius:8px;font-size:.88rem}
+  .sub a:hover{border-color:var(--accent);color:var(--accent)}
+  .video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .todo{background:#fff8e1;border:1px dashed #e0b400;color:#7a5d00;padding:.5rem .8rem;border-radius:8px;font-size:.9rem}
+  ul{padding-left:1.2rem}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2rem 1rem}
+  @media (max-width:640px){h1{font-size:1.6rem}.hero{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <span class="brand">Clément Llanas</span>
+    <nav id="nav">
+      <a href="#welcome">Welcome</a>
+      <a href="#engineering">Engineering course</a>
+      <a href="#mobility">International Mobility</a>
+      <a href="#civic">Sustainability &amp; Civic Engagement</a>
+      <a href="#sport">Sport &amp; other activities</a>
+      <a href="#career">Career Development</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ 1. WELCOME ============ -->
+<section class="tab" id="welcome">
+  <div class="card hero">
+    <!-- TODO: remplace photo.jpg par ta photo (à mettre dans le dépôt, à côté de index.html) -->
+    <img src="photo.jpg" alt="Portrait of Clément Llanas">
+    <div>
+      <h1>Hi, I'm Clément Llanas</h1>
+      <p class="tagline">Electrical engineering student · Braking system engineer, N7 Racing Team</p>
+      <p>
+        I study electrical engineering at ENSEEIHT (INP Toulouse, 3EA department). I'm passionate about
+        electrical systems, embedded electronics and motorsport engineering. As a braking system engineer
+        in the N7 Racing Team, I help design the braking system of an electric Formula Student car.
+        I'm currently pursuing an exchange semester at HUST in Wuhan, China.
+      </p>
+      <a class="btn" href="cv/CV_Clement_Llanas_EN.pdf" target="_blank">CV (English)</a>
+      <a class="btn alt" href="cv/CV_Clement_Llanas_FR.pdf" target="_blank">CV (Français)</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <h2>Currently working on</h2>
+  <div class="grid">
+    <div class="card"><h3>Formula Student braking system</h3><p>Design and validation of the braking system of the N7 Racing Team's electric vehicle.</p></div>
+    <div class="card"><h3>Exchange semester at HUST</h3><p>Studying electrical engineering abroad in Wuhan, China, and building an international profile.</p></div>
+  </div>
+
+  <h2>Interests &amp; hobbies</h2>
+  <div class="card">
+    <span class="tag">Motorsport</span>
+    <span class="tag">Hiking</span>
+    <span class="tag">Video games</span>
+    <span class="tag">Tabletop miniatures &amp; 3D printing</span>
+    <span class="tag">Languages</span>
+    <span class="tag">Anime</span>
+  </div>
+</section>
+
+<!-- ============ 2. ENGINEERING COURSE ============ -->
+<section class="tab" id="engineering">
+  <h1>Engineering course</h1>
+  <p class="tagline">ENSEEIHT – INP Toulouse · 3EA department</p>
+  <div class="sub"><a href="#eng-projects">Projects</a><a href="#eng-productions">Productions</a></div>
+
+  <h2 id="eng-projects">Projects</h2>
+  <div class="card">
+    <h3>N7 Racing Team – Braking system</h3>
+    <span class="tag">Formula Student</span><span class="tag">Braking</span><span class="tag">Electric vehicle</span>
+    <ul>
+      <li><b>Context:</b> design of an electric Formula Student car by a student team.</li>
+      <li><b>My role:</b> braking system engineer.</li>
+      <li><b>Methods:</b> sizing, simulation, component selection, testing. <i>(à compléter)</i></li>
+      <li><b>Outcome &amp; lessons:</b> <i>(à compléter : résultats chiffrés si possible)</i></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Project title #2</h3>
+    <p class="todo">TODO – Ajoute un autre projet (module, TP, projet perso). Structure conseillée : contexte → ton rôle → méthodes → résultats → ce que tu as appris.</p>
+  </div>
+
+  <h2 id="eng-productions">Productions</h2>
+  <div class="card">
+    <p class="todo">TODO – Ajoute ici tes rapports, schémas, simulations, code (liens vers tes dépôts GitHub), modèles CAO, etc.</p>
+  </div>
+</section>
+
+<!-- ============ 3. INTERNATIONAL MOBILITY ============ -->
+<section class="tab" id="mobility">
+  <h1>International Mobility</h1>
+  <div class="sub"><a href="#mob-hust">HUST exchange</a><a href="#mob-pce">PCE</a><a href="#mob-lv2">LV2</a></div>
+
+  <h2 id="mob-hust">Exchange at HUST – Wuhan, China</h2>
+  <div class="card">
+    <p>Exchange semester at Huazhong University of Science and Technology (HUST) in Wuhan.</p>
+    <p class="todo">TODO – Ajoute tes motivations, cours suivis, expériences culturelles, photos et ce que tu en retires.</p>
+  </div>
+
+  <h2 id="mob-pce">PCE</h2>
+  <div class="card"><p class="todo">TODO – Décris ton Projet Collectif / Expérience internationale (si applicable).</p></div>
+
+  <h2 id="mob-lv2">LV2 (second language)</h2>
+  <div class="card"><p class="todo">TODO – Langue étudiée, niveau actuel, certifications, objectifs.</p></div>
+</section>
+
+<!-- ============ 4. SUSTAINABILITY & CIVIC ============ -->
+<section class="tab" id="civic">
+  <h1>Sustainability &amp; Civic Engagement</h1>
+  <div class="card">
+    <p class="todo">TODO – Engagements citoyens et associatifs (40h d'engagement civique à valider en S9), actions liées au développement durable, bénévolat, etc.</p>
+  </div>
+</section>
+
+<!-- ============ 5. SPORT & OTHER ACTIVITIES ============ -->
+<section class="tab" id="sport">
+  <h1>Sport &amp; other activities</h1>
+  <div class="grid">
+    <div class="card"><h3>Sport</h3><p>Fitness training, hiking. <i>(à compléter)</i></p></div>
+    <div class="card"><h3>Creative hobbies</h3><p>Painting and converting tabletop miniatures, 3D printing. <i>(à compléter)</i></p></div>
+    <div class="card"><h3>Gaming &amp; other</h3><p>Video games, role-playing games, anime. <i>(à compléter)</i></p></div>
+  </div>
+</section>
+
+<!-- ============ 6. CAREER DEVELOPMENT ============ -->
+<section class="tab" id="career">
+  <h1>Career Development</h1>
+  <div class="sub">
+    <a href="#career-project">Career Project</a>
+    <a href="#career-internships">Internships</a>
+    <a href="#career-pep">PEP</a>
+  </div>
+
+  <h2 id="career-project">Career Project</h2>
+
+  <div class="card">
+    <h3>CVs &amp; LinkedIn</h3>
+    <a class="btn" href="cv/CV_Clement_Llanas_EN.pdf" target="_blank">CV – English</a>
+    <a class="btn" href="cv/CV_Clement_Llanas_FR.pdf" target="_blank">CV – Français</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL/" target="_blank" rel="noopener">LinkedIn (EN)</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL/?locale=fr_FR" target="_blank" rel="noopener">LinkedIn (FR)</a>
+  </div>
+
+  <div class="card">
+    <h3>Elevator pitch – Unique Value Proposition (2-3 min, English)</h3>
+    <p>Structure: present + (very brief) past + future.</p>
+    <div class="video">
+      <!-- TODO: remplace VIDEO_ID par l'ID de ta vidéo YouTube (mode "non répertoriée" possible) -->
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Elevator pitch – Clément Llanas" allowfullscreen></iframe>
+    </div>
+    <p class="todo" style="margin-top:.8rem">Si ta vidéo est un fichier : mets-la dans le dépôt et remplace l'iframe par
+      <code>&lt;video controls src="pitch.mp4"&gt;&lt;/video&gt;</code> (attention : 100 Mo max par fichier sur GitHub).</p>
+  </div>
+
+  <h2>3 role models</h2>
+  <div class="grid">
+    <div class="card"><h3>Role model #1</h3><p><b>Job / company:</b> …</p><p><b>Source:</b> My Job Glasses / alumni interview</p><p><b>What I learned:</b> …</p></div>
+    <div class="card"><h3>Role model #2</h3><p><b>Job / company:</b> …</p><p><b>Source:</b> …</p><p><b>What I learned:</b> …</p></div>
+    <div class="card"><h3>Role model #3</h3><p><b>Job / company:</b> …</p><p><b>Source:</b> …</p><p><b>What I learned:</b> …</p></div>
+  </div>
+
+  <h2>3 potential international mobility projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Project #1</h3><p><b>Aligned with role model:</b> #1</p><p><b>Country / organisation:</b> …</p><p><b>Why:</b> …</p></div>
+    <div class="card"><h3>Project #2</h3><p><b>Aligned with role model:</b> #2</p><p><b>Country / organisation:</b> …</p><p><b>Why:</b> …</p></div>
+    <div class="card"><h3>Project #3</h3><p><b>Aligned with role model:</b> #3</p><p><b>Country / organisation:</b> …</p><p><b>Why:</b> …</p></div>
+  </div>
+
+  <h2 id="career-internships">Internships</h2>
+  <div class="card"><p class="todo">TODO – Stages S6 &amp; S8 : entreprise, mission, résultats (méthode STAR : Situation, Tâche, Action, Résultat).</p></div>
+
+  <h2 id="career-pep">PEP</h2>
+  <div class="card"><p class="todo">TODO – Projet d'Études et Professionnel : objectifs, étapes, réflexions.</p></div>
+</section>
+
+</main>
+
+<footer>© <span id="year"></span> Clément Llanas · ENSEEIHT – INP Toulouse</footer>
+
+<script>
+  const tabs = [...document.querySelectorAll('section.tab')];
+  const links = [...document.querySelectorAll('#nav a')];
+  const ids = tabs.map(t => t.id);
+
+  function show(hash){
+    const id = (hash || '#welcome').replace('#','');
+    // si le hash est une sous-section (ex: #eng-projects), on active l'onglet parent
+    let target = document.getElementById(id);
+    let tab = target && target.closest('section.tab');
+    if (!tab) { tab = document.getElementById('welcome'); target = null; }
+    tabs.forEach(t => t.classList.toggle('active', t === tab));
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + tab.id));
+    if (target && target !== tab) target.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', () => show(location.hash));
+  show(location.hash);
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
