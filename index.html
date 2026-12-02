@@ -69,7 +69,7 @@
 <section class="tab" id="welcome">
   <div class="card hero">
     <!-- TODO: remplace photo.jpg par ta photo (à mettre dans le dépôt, à côté de index.html) -->
-    <img src="photo.jpg" alt="Portrait of Clément Llanas">
+    <img src="photo.jpg" alt="Portrait of Clément Llanas" loading="lazy">
     <div>
       <h1>Hi, I'm Clément Llanas</h1>
       <p class="tagline">Electrical engineering student · Braking system engineer, N7 Racing Team</p>
@@ -79,8 +79,8 @@
         in the N7 Racing Team, I help design the braking system of an electric Formula Student car.
         I'm currently pursuing an exchange semester at HUST in Wuhan, China.
       </p>
-      <a class="btn" href="cv/CV_Clement_Llanas_EN.pdf" target="_blank">CV (English)</a>
-      <a class="btn alt" href="cv/CV_Clement_Llanas_FR.pdf" target="_blank">CV (Français)</a>
+      <a class="btn" href="cv/CV_Clement_Llanas_EN.pdf" target="_blank" rel="noopener">CV (English)</a>
+      <a class="btn alt" href="cv/CV_Clement_Llanas_FR.pdf" target="_blank" rel="noopener">CV (Français)</a>
       <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
@@ -179,8 +179,8 @@
 
   <div class="card">
     <h3>CVs &amp; LinkedIn</h3>
-    <a class="btn" href="cv/CV_Clement_Llanas_EN.pdf" target="_blank">CV – English</a>
-    <a class="btn" href="cv/CV_Clement_Llanas_FR.pdf" target="_blank">CV – Français</a>
+    <a class="btn" href="cv/CV_Clement_Llanas_EN.pdf" target="_blank" rel="noopener">CV – English</a>
+    <a class="btn" href="cv/CV_Clement_Llanas_FR.pdf" target="_blank" rel="noopener">CV – Français</a>
     <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL/" target="_blank" rel="noopener">LinkedIn (EN)</a>
     <a class="btn alt" href="https://www.linkedin.com/in/TON-PROFIL/?locale=fr_FR" target="_blank" rel="noopener">LinkedIn (FR)</a>
   </div>
@@ -189,11 +189,9 @@
     <h3>Elevator pitch – Unique Value Proposition (2-3 min, English)</h3>
     <p>Structure: present + (very brief) past + future.</p>
     <div class="video">
-      <!-- TODO: remplace VIDEO_ID par l'ID de ta vidéo YouTube (mode "non répertoriée" possible) -->
-      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Elevator pitch – Clément Llanas" allowfullscreen></iframe>
+      <!-- Remplacer VIDEO_ID par l'ID de ta vidéo YouTube (mode "non répertoriée" recommandé) -->
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Elevator pitch – Clément Llanas" allowfullscreen loading="lazy"></iframe>
     </div>
-    <p class="todo" style="margin-top:.8rem">Si ta vidéo est un fichier : mets-la dans le dépôt et remplace l'iframe par
-      <code>&lt;video controls src="pitch.mp4"&gt;&lt;/video&gt;</code> (attention : 100 Mo max par fichier sur GitHub).</p>
   </div>
 
   <h2>3 role models</h2>
