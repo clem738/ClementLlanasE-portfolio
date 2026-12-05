@@ -133,6 +133,18 @@
     <a class="btn" href="projects/Moniteur_Cardiaque_Rapport.pdf" target="_blank" rel="noopener">Report (PDF, French)</a>
     <a class="btn alt" href="projects/PPG_Analog_Front_End_Datasheet.pdf" target="_blank" rel="noopener">Datasheet (PDF)</a>
   </div>
+  <div class="card">
+    <h3>Wireless audio link by infrared FM – 2nd-year analog project</h3>
+    <span class="tag">Analog electronics</span><span class="tag">FM modulation</span><span class="tag">PSpice</span><span class="tag">PCB</span><span class="tag">Team of 2</span>
+    <ul>
+      <li><b>Context:</b> analog electronics project: transmit an audio signal through the air with an infrared beam (CQY89A LED), using frequency modulation on a 260 kHz subcarrier. Done in a team of two. The first report covers the <b>transmitter</b>, powered from a single 3.3 V supply; the second part of the project is the optical receiver.</li>
+      <li><b>Transmitter blocks:</b> input audio filter (50 Hz – 6 kHz band-pass with +20 dB/decade pre-emphasis from 800 Hz, op-amp based); voltage-controlled oscillator (VCO) built with discrete bipolar transistors; MOSFET driver switching the infrared LED at 50 mA peak.</li>
+      <li><b>Methods:</b> theoretical sizing with standard component values, PSpice simulation, then measurements on breadboard and on PCB, compared at each step; Monte-Carlo analysis of the VCO; optical link budget.</li>
+      <li><b>Results:</b> carrier measured at 261.5 kHz (adjustable to 260 kHz), VCO gain 16.05 kHz/V against 15 kHz/V targeted, VCO consumption about 5.1 mA, audio filter cut-offs of 55 Hz and 6 kHz, LED average current of 25 mA. The transmitter meets the specifications.</li>
+      <li><b>What I learned:</b> the effect of real component imperfections (parasitic capacitances, tolerances) on a design, and the value of comparing theory, simulation and measurement.</li>
+    </ul>
+    <a class="btn" href="projects/Liaison_Optique_Emetteur_Rapport.pdf" target="_blank" rel="noopener">Transmitter report (PDF, French)</a>
+  </div>
 
   <h2 id="eng-productions">Productions</h2>
   <div class="card">
