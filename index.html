@@ -121,8 +121,17 @@
     </ul>
   </div>
   <div class="card">
-    <h3>Project title #2</h3>
-    <p class="todo">TODO – Ajoute un autre projet (module, TP, projet perso). Structure conseillée : contexte → ton rôle → méthodes → résultats → ce que tu as appris.</p>
+    <h3>Connected heart-rate monitor (PPG) – 1st-year electronics project</h3>
+    <span class="tag">Analog electronics</span><span class="tag">ADC</span><span class="tag">PCB</span><span class="tag">Team of 4</span>
+    <ul>
+      <li><b>Context:</b> "Connected Object" project of the electronics option: design a sensor that measures heart rate by photoplethysmography (PPG), with a team of four students.</li>
+      <li><b>My work (team):</b> characterisation of the SFH7070 sensor (green LED, 530 nm) and choice of the LED bias current and transimpedance resistor; LED current source; noise analysis; multi-stage amplifier; 2nd-order Butterworth low-pass filter (Rauch); 8-bit single-slope ADC sampled at 100 Hz.</li>
+      <li><b>Methods:</b> theoretical sizing, SPICE simulation, PCB design, soldering and debugging with an oscilloscope; ADC characterisation (INL, DNL, FFT).</li>
+      <li><b>Results:</b> 5 V supply, 12 mA consumption, useful bandwidth 0.11–11 Hz, total signal-to-noise ratio of the analog chain of 61 dB. The ADC showed a significant gain error (INL/DNL well above ±1 LSB), identified in the report.</li>
+      <li><b>What I learned:</b> trade-offs in analog design, from specification to measurement, autonomy and task sharing in a team. With hindsight, we should have started the digital code and the analog simulation in parallel.</li>
+    </ul>
+    <a class="btn" href="projects/Moniteur_Cardiaque_Rapport.pdf" target="_blank" rel="noopener">Report (PDF, French)</a>
+    <a class="btn alt" href="projects/PPG_Analog_Front_End_Datasheet.pdf" target="_blank" rel="noopener">Datasheet (PDF)</a>
   </div>
 
   <h2 id="eng-productions">Productions</h2>
